@@ -1,0 +1,1 @@
+This a dataset of 200 images of matooke (bananas) collected across a couple of weeks. The dataset is of 100 ripe and 100 unripe bananas.
